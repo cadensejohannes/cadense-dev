@@ -3,7 +3,7 @@ name: Verify unavailable-order queue changes
 on:
   push:
     branches:
-      - fix/hide-unavailable-orders
+      - fix/unavailable-order-review
   workflow_dispatch:
 
 permissions:
